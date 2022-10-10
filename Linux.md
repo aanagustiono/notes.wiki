@@ -1,12 +1,50 @@
 
-<b>Download ALL Folders, SubFolders, and Files using Wget</b>
+<b>## Download ALL Folders, SubFolders, and Files using Wget #########################</b>
 <pre>
 wget -r --no-parent http://www.mysite.com/Pictures/
-</pre>
+
 #or to retrieve the content, without downloading the "index.html" files:
-<pre>
 wget -r --no-parent --reject "index.html*" http://www.mysite.com/Pictures/
 </pre>
 <a href="https://stackoverflow.com/a/273776">https://stackoverflow.com/a/273776</a><br>
 
+<b>## Disabling IPv6 #########################################</b>
+<p>Edit your <code>/etc/default/grub</code> configuration file with your favorite editor:</p>
+<pre>
+sudo vi /etc/default/grub
+</pre>
+<p>Your configuration should look similar to the following one:</p>
+<pre>
+GRUB_DEFAULT=0
+GRUB_TIMEOUT_STYLE=hidden
+GRUB_TIMEOUT=0
+GRUB_DISTRIBUTOR=`lsb_release -i -s 2> /dev/null || echo Debian`
+GRUB_CMDLINE_LINUX_DEFAULT=""
+GRUB_CMDLINE_LINUX=""
+</pre>
+<p>Set the option <code>ipv6.disable=1</code> in <code>GRUB_CMDLINE_LINUX_DEFAULT</code> and <code>GRUB_CMDLINE_LINUX</code>. Both lines should then look like the following:</p>
+<pre>
+GRUB_CMDLINE_LINUX_DEFAULT="ipv6.disable=1"
+GRUB_CMDLINE_LINUX="ipv6.disable=1"
+</pre>
+<p>If there are already other options set you need to add new ones separated by a space:</p>
+<pre>
+GRUB_CMDLINE_LINUX_DEFAULT="maybe-ubiquity ipv6.disable=1"
+GRUB_CMDLINE_LINUX="ipv6.disable=1"
+</pre>
+<p>For our changes to take effect you have to update the GRUB bootloader:</p>
+<pre>
+sudo update-grub2
+</pre>
+<p>After the configuration files are updates without an error reboot your system:</p>
+<pre>
+sudo reboot now
+</pre>
+<p>Once your system is up again check the IP configuration. There should be no IPv6 addresses:</p>
+<pre>
+ip a
+</pre>
+<p>Quick extra note: If you are using a hypervisor like ESXi you may need to shut down your VM and boot it again for the IP changes to take effect in your GUI.</p>
 
+<h4>Conclusion</h4>
+<p>Using kernel boot parameters is the easiest way to disable IPv6. To enable it again remove the <code>ipv6.disable=1</code> parameter and reboot your server.</p>
