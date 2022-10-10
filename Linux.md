@@ -7,7 +7,7 @@ wget -r --no-parent http://www.mysite.com/Pictures/
 wget -r --no-parent --reject "index.html*" http://www.mysite.com/Pictures/
 </pre>
 <a href="https://stackoverflow.com/a/273776">https://stackoverflow.com/a/273776</a><br>
-
+<hr>
 <b>## Disabling IPv6 #########################################</b>
 <p>Edit your <code>/etc/default/grub</code> configuration file with your favorite editor:</p>
 <pre>
@@ -49,3 +49,4 @@ ip a
 <h4>Conclusion</h4>
 <p>Using kernel boot parameters is the easiest way to disable IPv6. To enable it again remove the <code>ipv6.disable=1</code> parameter and reboot your server.</p>
 <p>Artikel by https://niksec.com/completely-disable-ipv6-on-ubuntu/</p>
+<hr>
