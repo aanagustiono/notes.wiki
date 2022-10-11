@@ -1,6 +1,6 @@
 001. <u>scrcpy</u>
 <p>This application provides display and control of Android devices connected via USB or [over TCP/IP](https://github.com/Genymobile/scrcpy#tcpip-wireless). It does not require any root access. It works on GNU/Linux, Windows and macOS.</p>
-<img src="https://github.com/Genymobile/scrcpy/raw/master/assets/screenshot-debian-600.jpg">
+<img src="https://github.com/Genymobile/scrcpy/raw/master/assets/screenshot-debian-600.jpg"><br>
 <a href="https://github.com/Genymobile/scrcpy">https://github.com/Genymobile/scrcpy</a>
 <hr>
 
