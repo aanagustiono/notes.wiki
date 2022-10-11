@@ -50,3 +50,18 @@ ip a
 <p>Using kernel boot parameters is the easiest way to disable IPv6. To enable it again remove the <code>ipv6.disable=1</code> parameter and reboot your server.</p>
 <p>Artikel by https://niksec.com/completely-disable-ipv6-on-ubuntu/</p>
 <hr>
+
+<b>How to Fix ‘apt-key’ Deprecation Warning on Ubuntu</b>
+<p>If you see an apt-key deprecated warning when you run apt update on Ubuntu and want to fix it, you’re in the right place
+</p>
+<p>In this post I walk you (and myself) through the process. See, after I followed the steps to [install TeamViewer on Ubuntu](https://www.omgubuntu.co.uk/2022/06/how-to-install-teamviewer-in-ubuntu) I noticed the following error every time I run <code>apt update:</code></p>
+<pre>
+W: https://linux.teamviewer.com/deb/dists/stable/InRelease: Key is stored in legacy trusted.gpg keyring (/etc/apt/trusted.gpg), see the DEPRECATION section in apt-key(8) for details.
+</pre>
+<p>Solusi :</p>
+<pre>
+cd /etc/apt
+sudo cp trusted.gpg trusted.gpg.d
+sudo apt update
+</pre>
+<hr>
