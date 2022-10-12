@@ -27,7 +27,7 @@
 <hr>
 
 006. <h4><a href="https://langyal.gitlab.io/blog/posts/openstack-deploy/">openstack-deploy</a></h4>
-<p>https://langyal.gitlab.io/blog/posts/openstack-deploy/</p>
+<p>we will deploy a working private cloud now, step-by-step. This is usually not the way you do it in production: you’d use a bundle - and even better a pipeline that includes the bundle.</p>
 <img src="https://langyal.gitlab.io/blog/0001-1lab-design.png">
 <hr>
 
