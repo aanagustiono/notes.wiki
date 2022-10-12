@@ -17,3 +17,11 @@
 <p>I have tried to follow the [official documentation](http://docs.openstack.org/developer/devstack/), but it was easy to get lost there.</p>
 <img src="https://vocon-it.com/wp-content/uploads/2016/06/2016-06-21-1.png?w=748">
 <hr>
+
+005. <h4>apache-cloud-stack</h4>
+<ul>
+<li><a href="https://technologyrss.com/how-to-install-apache-cloud-stack-management-server-on-ubuntu-20-04/">how-to-install-apache-cloud-stack-management-server-on-ubuntu-20-04</a></li>
+<li><a href="https://technologyrss.com/private-cloud-setup-step-by-step/">private-cloud-setup-step-by-step</a></li>
+</ul>
+<img src="https://technologyrss.com/wp-content/uploads/2020/09/Apache-CloudStack-Management-Server-Network-Diagram.png">
+<hr>
