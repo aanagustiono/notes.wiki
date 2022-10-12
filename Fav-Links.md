@@ -9,3 +9,8 @@
 <img src="https://github.com/AykutSarac/jsoncrack.com/raw/main/public/assets/jsoncrack-screenshot.webp"><br>
 <a href="https://github.com/AykutSarac/jsoncrack.com">jsoncrack.com</a>
 <hr>
+
+003. <u>Installing_Ubuntu_20.04_via_a_serial_console</u>
+<p>Normally, an operating system is installed with a connected monitor, keyboard and optional mouse. This is not possible on systems without graphics output. In this example, we show how to install [Ubuntu](https://www.thomas-krenn.com/en/wiki/Current_version_information_for_Ubuntu) via the serial console on a machine without a graphics chip and video output. A network connection to mirror servers to reload program packages is desirable.</p>
+<img src="https://www.thomas-krenn.com/de/wikiDE/images/4/4b/Putty_Ubuntu20.04_mini_iso.png"><br>
+<a href="https://www.thomas-krenn.com/en/wiki/Installing_Ubuntu_20.04_via_a_serial_console">Installing_Ubuntu_20.04_via_a_serial_console</a>
