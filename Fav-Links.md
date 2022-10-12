@@ -31,9 +31,9 @@
 <img src="https://langyal.gitlab.io/blog/0001-1lab-design.png">
 <hr>
 
-007. <h4>x</h4>
-<p> x </p>
-<img src="">
+007. <h4><a href="https://docs.openstack.org/project-deploy-guide/charm-deployment-guide/train/install-maas.html">install-maas openstack.org</a></h4>
+<p>[MAAS](https://maas.io/), Metal As A Service, brings cloud convenience to your hardware, enabling pools of physical servers to be controlled just like virtual machines in the cloud.</p>
+<img src="https://docs.openstack.org/project-deploy-guide/charm-deployment-guide/train/_images/install-maas_power.png">
 <hr>
 
 008. <h4>x</h4>
