@@ -25,3 +25,18 @@
 </ul>
 <img src="https://technologyrss.com/wp-content/uploads/2020/09/Apache-CloudStack-Management-Server-Network-Diagram.png">
 <hr>
+
+006. <h4><a href="https://langyal.gitlab.io/blog/posts/openstack-deploy/">openstack-deploy</a></h4>
+<p>https://langyal.gitlab.io/blog/posts/openstack-deploy/</p>
+<img src="https://langyal.gitlab.io/blog/0001-1lab-design.png">
+<hr>
+
+007. <h4>x</h4>
+<p> x </p>
+<img src="">
+<hr>
+
+008. <h4>x</h4>
+<p> x </p>
+<img src="">
+<hr>
