@@ -36,7 +36,17 @@
 <img src="https://docs.openstack.org/project-deploy-guide/charm-deployment-guide/train/_images/install-maas_power.png">
 <hr>
 
+008. <h4><a href="https://www.howtoforge.com/how-to-install-gitlab-with-docker-on-ubuntu-22-04/">how-to-install-gitlab-with-docker-on-ubuntu-22-04</a></h4>
+<p>Gitlab Server is an open-source version of the cloud-hosted Gitlab version control. The advantage of self-hosting your repositories over cloud hosting is the total control over your code.</p>
+<img src="https://www.howtoforge.com/images/how_to_install_gitlab_with_docker_on_ubuntu_2204/gitlab-project-page.png?ezimgfmt=rs:750x685/rscb5/ng:webp/ngcb5">
+<hr>
+
 008. <h4>x</h4>
 <p> x </p>
 <img src="">
 <hr>
+
+
+
+
+
