@@ -1,7 +1,8 @@
 ### Allow Remote Access to a MySQL Database
 
-If you don’t have a database, you will need one to start. Log in to MySQL first with the following command:
+
 <pre>
+# If you don’t have a database, you will need one to start. Log in to MySQL first with the following command:
 osboxes@osboxes:~$ sudo mysql -u root -p
 
 # Once you login, create a new database named testdb using the following command:
