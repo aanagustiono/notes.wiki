@@ -3,13 +3,13 @@
 If you don’t have a database, you will need one to start. Log in to MySQL first with the following command:
 <pre>
 osboxes@osboxes:~$ sudo mysql -u root -p
-</pre>
 
-Once you login, create a new database named testdb using the following command:
-<pre>mysql> CREATE DATABASE testdb;</pre>
+# Once you login, create a new database named testdb using the following command:
+mysql> CREATE DATABASE testdb;
  
-Next, create a new user named testuser using the following command:
-<pre>mysql> CREATE USER ‘testuser’@’10.0.2.15’ IDENTIFIED BY ‘password’;</pre>
+# Next, create a new user named testuser using the following command:
+mysql> CREATE USER ‘testuser’@’10.0.2.15’ IDENTIFIED BY ‘password’;
+</pre>
 
 Next, grant remote user access to a new database created using the following command:
 <pre>mysql> GRANT ALL PRIVILEGES ON testdb.* TO ‘testuser’@’10.0.2.15’ WITH GRANT OPTION;</pre>
