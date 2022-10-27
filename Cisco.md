@@ -1,6 +1,4 @@
-#######################################################################
-    CheatSheet Config Cisco
-#######################################################################
+###CheatSheet Config Cisco
 
 A. Enable Telnet Management on Cisco Catalyst Switch
 <pre>
