@@ -41,9 +41,10 @@
 <img src="https://www.howtoforge.com/images/how_to_install_gitlab_with_docker_on_ubuntu_2204/gitlab-project-page.png?ezimgfmt=rs:750x685/rscb5/ng:webp/ngcb5">
 <hr>
 
-008. <h4>x</h4>
-<p> x </p>
-<img src="">
+008. <h4><a href="https://code-boxx.com/">code-boxx.com</a></h4>
+<p>blog dedicated to sharing web and software development knowledge (geeky programming and coding stuff).</p>
+<img src="https://code-boxx.com/wp-content/uploads/2019/04/cover-prog-help.jpg?ezimgfmt=rs:779x467/rscb30/ng:webp/ngcb30">
+<p>It also houses some open-source projects, released under the MIT license.</p>
 <hr>
 
 
