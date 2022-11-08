@@ -66,6 +66,8 @@ sudo apt update
 </pre>
 Cara lain
 <pre>
- curl -s http://download.cloudstack.org/release.asc |sudo gpg --no-default-keyring --keyring gnupg-ring:/etc/apt/trusted.gpg.d/cloudstack.gpg --import
+curl http://download.cloudstack.org/release.asc | gpg --dearmor | sudo dd of=/usr/local/share/keyrings/cloudstack.gpg
+
+deb [signed-by=/usr/local/share/keyrings/cloudstack.gpg]  http://download.cloudstack.org/ubuntu jammy 4.17 
 </pre>
 <hr>
