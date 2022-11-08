@@ -66,6 +66,6 @@ sudo apt update
 </pre>
 Cara lain
 <pre>
- curl -s http://download.cloudstack.org/release.asc |sudo gpg --no-default-keyring --keyring gnupg-ring:/etc/apt/trusted.gpg.d/NAME.gpg --import
+ curl -s http://download.cloudstack.org/release.asc |sudo gpg --no-default-keyring --keyring gnupg-ring:/etc/apt/trusted.gpg.d/cloudstack.gpg --import
 </pre>
 <hr>
