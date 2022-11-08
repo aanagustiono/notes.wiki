@@ -64,4 +64,8 @@ cd /etc/apt
 sudo cp trusted.gpg trusted.gpg.d
 sudo apt update
 </pre>
+Cara lain
+<pre>
+ curl -s http://download.cloudstack.org/release.asc |sudo gpg --no-default-keyring --keyring gnupg-ring:/etc/apt/trusted.gpg.d/NAME.gpg --import
+</pre>
 <hr>
