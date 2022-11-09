@@ -47,7 +47,10 @@
 <p>It also houses some open-source projects, released under the MIT license.</p>
 <hr>
 
-
+008. <h4><a href="https://rohityadav.cloud/blog/cloudstack-kvm/">cloudstack-kvm</a></h4>
+<p>This is a build your own IaaS cloud guide on setting up a Apache CloudStack based cloud on a single Ubuntu 18.04/20.04/22.04 (LTS) host that is also used as a KVM host.</p>
+<img src="https://rohityadav.cloud/images/rpi4/addzone.png">
+<hr>
 
 
 
