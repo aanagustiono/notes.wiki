@@ -1,5 +1,5 @@
 
-<b>## Download ALL Folders, SubFolders, and Files using Wget #########################</b>
+<h4>1. Download ALL Folders, SubFolders, and Files using Wget #########################</h4>
 <pre>
 wget -r --no-parent http://www.mysite.com/Pictures/
 
@@ -8,7 +8,7 @@ wget -r --no-parent --reject "index.html*" http://www.mysite.com/Pictures/
 </pre>
 <a href="https://stackoverflow.com/a/273776">https://stackoverflow.com/a/273776</a><br>
 <hr>
-<b>## Disabling IPv6 #########################################</b>
+<h4>2. Disabling IPv6 #########################################</h4>
 <p>Edit your <code>/etc/default/grub</code> configuration file with your favorite editor:</p>
 <pre>
 sudo vi /etc/default/grub
@@ -71,3 +71,26 @@ curl http://download.cloudstack.org/release.asc | gpg --dearmor | sudo dd of=/us
 deb [signed-by=/usr/local/share/keyrings/cloudstack.gpg]  http://download.cloudstack.org/ubuntu jammy 4.17 
 </pre>
 <hr>
+
+<h4>Create the VLAN device using the ip command</h4>
+<p>Use the <code>ip command</code> as follows for the interface eth0, and the vlan id is 5:</p>
+<pre>
+# ip link add link eth0 name eth0.5 type vlan id 5
+# ip link
+# ip -d link show eth0.5
+</pre>
+<p>You need to activate and add an IP address to vlan link, type:</p>
+<pre>
+# ip addr add 192.168.1.200/24 brd 192.168.1.255 dev eth0.5
+# ip link set dev eth0.5 up
+</pre>
+<p>All traffic will go through the eth0 interface bith with a BLAN tag 5. Only VLAN aware devices can accept the traffic, otherwise the traffic is dropped.</p>
+
+<b>How can I remove VLAN ID 5?</b>
+<p>Type the following commands</p>
+<pre>
+# ip link set dev eth0.5 down
+# ip link delete eth0.5
+</pre>
+
+</p>
