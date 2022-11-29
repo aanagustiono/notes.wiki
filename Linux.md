@@ -1,5 +1,5 @@
 
-<h4>1. Download ALL Folders, SubFolders, and Files using Wget #########################</h4>
+<h4>1. Download ALL Folders, SubFolders, and Files using <code>Wget</code></h4>
 <pre>
 wget -r --no-parent http://www.mysite.com/Pictures/
 
@@ -8,7 +8,7 @@ wget -r --no-parent --reject "index.html*" http://www.mysite.com/Pictures/
 </pre>
 <a href="https://stackoverflow.com/a/273776">https://stackoverflow.com/a/273776</a><br>
 <hr>
-<h4>2. Disabling IPv6 #########################################</h4>
+<h4>2. Disabling IPv6</h4>
 <p>Edit your <code>/etc/default/grub</code> configuration file with your favorite editor:</p>
 <pre>
 sudo vi /etc/default/grub
@@ -46,12 +46,12 @@ ip a
 </pre>
 <p>Quick extra note: If you are using a hypervisor like ESXi you may need to shut down your VM and boot it again for the IP changes to take effect in your GUI.</p>
 
-<h4>Conclusion</h4>
+<h4>3. Conclusion</h4>
 <p>Using kernel boot parameters is the easiest way to disable IPv6. To enable it again remove the <code>ipv6.disable=1</code> parameter and reboot your server.</p>
 <p>Artikel by https://niksec.com/completely-disable-ipv6-on-ubuntu/</p>
 <hr>
 
-<b>How to Fix ‘apt-key’ Deprecation Warning on Ubuntu</b>
+<h4>4. How to Fix "apt-key" Deprecation Warning on Ubuntu</h4>
 <p>If you see an apt-key deprecated warning when you run apt update on Ubuntu and want to fix it, you’re in the right place
 </p>
 <p>In this post I walk you (and myself) through the process. See, after I followed the steps to [install TeamViewer on Ubuntu](https://www.omgubuntu.co.uk/2022/06/how-to-install-teamviewer-in-ubuntu) I noticed the following error every time I run <code>apt update:</code></p>
@@ -72,7 +72,7 @@ deb [signed-by=/usr/local/share/keyrings/cloudstack.gpg]  http://download.clouds
 </pre>
 <hr>
 
-<h4>Create the VLAN device using the ip command</h4>
+<h4>5 Create the VLAN device using the ip command</h4>
 <p>Use the <code>ip command</code> as follows for the interface eth0, and the vlan id is 5:</p>
 <pre>
 # ip link add link eth0 name eth0.5 type vlan id 5
